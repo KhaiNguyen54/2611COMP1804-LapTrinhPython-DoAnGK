@@ -14,7 +14,6 @@ Dự án dùng [Melbourne Housing Snapshot](https://www.kaggle.com/datasets/dans
 | `pipeline.py`, `train_model.py` | Làm sạch, phân tích và huấn luyện |
 | `melbourne_data_analysis_pipeline.ipynb` | Notebook phân tích |
 | `outputs/`, `models/` | Bảng kết quả, biểu đồ và mô hình đã huấn luyện |
-| `report/` | Mã LaTeX, [báo cáo PDF](report/B%C3%A1o%20c%C3%A1o%20%C4%91%E1%BB%93%20%C3%A1n%20GK%20-%20L%E1%BA%ADp%20tr%C3%ACnh%20Python.pdf) và [Source Code.pdf](report/Source%20Code.pdf) |
 | `tests/` | Kiểm thử |
 
 ## 3. Cài đặt môi trường
@@ -77,14 +76,3 @@ Random Forest được chọn, đạt MAE **156.203 AUD**, RMSE **265.501 AUD** 
 
 Mô hình và cấu hình được lưu trong `models/best_pipeline.joblib` và `models/model_metadata.json`. Xem các bảng `outputs/model_*metrics.csv`, `outputs/test_predictions.csv` và biểu đồ chẩn đoán `06`–`07` để tra cứu kết quả.
 
-## 10. Biên dịch báo cáo LaTeX
-
-Chạy cả hai script để tạo hình và số liệu trong `outputs/`, sau đó biên dịch hai lần bằng XeLaTeX.
-
-```powershell
-cd report
-xelatex "Báo cáo đồ án GK - Lập trình Python.tex"
-xelatex "Báo cáo đồ án GK - Lập trình Python.tex"
-```
-
-Báo cáo dẫn nguồn đến các tệp trong `outputs/`, gồm `report_metrics.csv` và `model_error_metrics.csv`. Phụ lục B đối chiếu với kết quả trước khi xử lý ngoại lai trong `outputs/doi_chung/`.
